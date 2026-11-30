@@ -1,0 +1,41 @@
+================================
+       LINUX SYSTEM REPORT
+================================
+
+Date and Time:
+Mon Nov 30 04:36:26 UTC 2026
+
+Current User:
+codespace
+
+Hostname:
+codespaces-6f9c69
+
+Operating System:
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+
+Kernel Information:
+6.8.0-1070-azure
+
+System Uptime:
+ 04:36:26 up  1:12,  0 user,  load average: 0.37, 0.23, 0.38
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   12G   19G  38% /
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       2.0Gi       318Mi        66Mi       5.8Gi       5.7Gi
+Swap:             0B          0B          0B
+
+CPU Information:
+Architecture:                            x86_64
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Model name:                              AMD EPYC 7763 64-Core Processor
+NUMA node0 CPU(s):                       0,1
+
+================================
+       REPORT COMPLETED
+================================
