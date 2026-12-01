@@ -1,83 +1,51 @@
-]633;E;echo "# Linux System Profile";f38922bc-f188-4f7e-a8cd-0422e273184f]633;C# Linux System Profile
 
-## System Information
+# Linux System Profile
 
-```
-========== OPERATING SYSTEM ==========
-PRETTY_NAME="Ubuntu 24.04.5 LTS"
-NAME="Ubuntu"
-VERSION_ID="24.04"
-VERSION="24.04.5 LTS (Noble Numbat)"
-VERSION_CODENAME=noble
-ID=ubuntu
-ID_LIKE=debian
-HOME_URL="https://www.ubuntu.com/"
-SUPPORT_URL="https://help.ubuntu.com/"
-BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
-PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
-UBUNTU_CODENAME=noble
-LOGO=ubuntu-logo
-========== KERNEL INFORMATION ==========
-Linux codespaces-6f9c69 6.8.0-1070-azure #78~22.04.1-Ubuntu SMP Thu Sep 24 18:46:45 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
-========== CURRENT USER ==========
-codespace
-========== HOSTNAME ==========
-codespaces-6f9c69
-========== CURRENT DIRECTORY ==========
-/workspaces/DeveloperPortfolio
-========== DISK SPACE ==========
-Filesystem      Size  Used Avail Use% Mounted on
-overlay          32G   12G   19G  38% /
-tmpfs            64M     0   64M   0% /dev
-shm              64M     0   64M   0% /dev/shm
-/dev/root        29G   16G   14G  55% /vscode
-/dev/loop4       32G   12G   19G  38% /workspaces
-/dev/sda1        44G  3.7G   39G   9% /tmp
-========== MEMORY ==========
-               total        used        free      shared  buff/cache   available
-Mem:           7.8Gi       2.0Gi       332Mi        66Mi       5.8Gi       5.7Gi
-Swap:             0B          0B          0B
-========== CPU INFORMATION ==========
-Architecture:                            x86_64
-CPU op-mode(s):                          32-bit, 64-bit
-Address sizes:                           48 bits physical, 48 bits virtual
-Byte Order:                              Little Endian
-CPU(s):                                  2
-On-line CPU(s) list:                     0,1
-Vendor ID:                               AuthenticAMD
-Model name:                              AMD EPYC 7763 64-Core Processor
-CPU family:                              25
-Model:                                   1
-Thread(s) per core:                      2
-Core(s) per socket:                      1
-Socket(s):                               1
-Stepping:                                1
-BogoMIPS:                                4890.84
-Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl tsc_reliable nonstop_tsc cpuid extd_apicid aperfmperf tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves user_shstk clzero xsaveerptr rdpru arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm
-Virtualization:                          AMD-V
-Hypervisor vendor:                       Microsoft
-Virtualization type:                     full
-L1d cache:                               32 KiB (1 instance)
-L1i cache:                               32 KiB (1 instance)
-L2 cache:                                512 KiB (1 instance)
-L3 cache:                                32 MiB (1 instance)
-NUMA node(s):                            1
-NUMA node0 CPU(s):                       0,1
-Vulnerability Gather data sampling:      Not affected
-Vulnerability Indirect target selection: Not affected
-Vulnerability Itlb multihit:             Not affected
-Vulnerability L1tf:                      Not affected
-Vulnerability Mds:                       Not affected
-Vulnerability Meltdown:                  Not affected
-Vulnerability Mmio stale data:           Not affected
-Vulnerability Reg file data sampling:    Not affected
-Vulnerability Retbleed:                  Not affected
-Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
-Vulnerability Spec store bypass:         Vulnerable
-Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
-Vulnerability Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
-Vulnerability Srbds:                     Not affected
-Vulnerability Tsa:                       Vulnerable: Clear CPU buffers attempted, no microcode
-Vulnerability Tsx async abort:           Not affected
-Vulnerability Vmscape:                   Not affected
-```
+## System Specifications
+
+| Component | Specification |
+|---|---|
+| Operating System | Ubuntu 24.04.5 LTS |
+| Kernel Version | Linux 6.8.0-1070-azure |
+| CPU Model | AMD EPYC 9V74 80-Core Processor |
+| Allocated CPU Cores | 2 |
+| Total RAM | 7.8 GiB |
+| Available RAM | Approximately 5.3 GiB (varies) |
+| Storage | Virtual disks in GitHub Codespaces |
+| Workspace Filesystem | Approximately 32 GB overlay |
+
+**Note:** This profile describes the GitHub Codespaces virtual environment, not the physical MacBook hardware. The physical SSD/HDD type cannot be confirmed from the virtual disk information.
+
+## Binary Number Representation
+
+### 1. Decimal 75 to Binary
+
+Divide the number by 2 repeatedly and record the remainders.
+
+| Division | Quotient | Remainder |
+|---|---:|---:|
+| 75 / 2 | 37 | 1 |
+| 37 / 2 | 18 | 1 |
+| 18 / 2 | 9 | 0 |
+| 9 / 2 | 4 | 1 |
+| 4 / 2 | 2 | 0 |
+| 2 / 2 | 1 | 0 |
+| 1 / 2 | 0 | 1 |
+
+Reading remainders from bottom to top:
+
+**(75)₁₀ = (1001011)₂**
+
+### 2. Binary 110101 to Decimal
+
+Using positional weights:
+
+= 1 × 2⁵ + 1 × 2⁴ + 0 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰
+
+= 32 + 16 + 0 + 4 + 0 + 1
+
+**(110101)₂ = (53)₁₀**
+
+### 3. Why Computers Use Binary
+
+Computers use binary because digital electronic circuits can reliably represent two states, 0 and 1.

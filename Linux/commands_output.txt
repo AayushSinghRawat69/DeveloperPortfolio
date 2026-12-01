@@ -1,77 +1,58 @@
-========== OPERATING SYSTEM ==========
-PRETTY_NAME="Ubuntu 24.04.5 LTS"
-NAME="Ubuntu"
-VERSION_ID="24.04"
-VERSION="24.04.5 LTS (Noble Numbat)"
-VERSION_CODENAME=noble
-ID=ubuntu
-ID_LIKE=debian
-HOME_URL="https://www.ubuntu.com/"
-SUPPORT_URL="https://help.ubuntu.com/"
-BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
-PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
-UBUNTU_CODENAME=noble
-LOGO=ubuntu-logo
-========== KERNEL INFORMATION ==========
-Linux codespaces-6f9c69 6.8.0-1070-azure #78~22.04.1-Ubuntu SMP Thu Sep 24 18:46:45 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
-========== CURRENT USER ==========
-codespace
-========== HOSTNAME ==========
-codespaces-6f9c69
-========== CURRENT DIRECTORY ==========
-/workspaces/DeveloperPortfolio
-========== DISK SPACE ==========
+]633;E;echo "===== ls -la ~ =====";5f6bd184-03a7-45a0-9c5d-6aec2e226d30]633;C===== ls -la ~ =====
+total 124
+drwxr-x--- 1 codespace codespace 4096 Dec  1 09:42 .
+drwxr-xr-x 1 root      root      4096 Nov 30 03:57 ..
+drwxrwxr-x 2 codespace codespace 4096 Oct 28 18:51 .anaconda
+-rw-r--r-- 1 codespace codespace  220 Mar 31  2024 .bash_logout
+-rw-r--r-- 1 codespace codespace 5885 Oct 28 18:48 .bashrc
+drwxrwxr-x 1 codespace codespace 4096 Nov 30 04:14 .cache
+drwxrwxr-x 3 codespace codespace 4096 Oct 28 18:51 .conda
+drwxr-xr-x 1 codespace codespace 4096 Nov 30 04:23 .config
+drwx------ 5 codespace codespace 4096 Dec  1 07:27 .copilot
+lrwxrwxrwx 1 root      root        47 Nov 30 03:57 .docker -> /workspaces/.codespaces/.persistedshare/.docker
+lrwxrwxrwx 1 root      root        17 Oct 28 19:05 .dotnet -> /usr/share/dotnet
+-rw-r--r-- 1 codespace codespace  126 Nov 30 03:57 .gitconfig
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .hugo
+drwxrwxr-x 2 codespace codespace 4096 Oct 28 19:05 .jupyter
+-rw------- 1 codespace codespace   20 Dec  1 09:42 .lesshst
+drwxrwxr-x 1 codespace codespace 4096 Oct 28 19:05 .local
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .maven
+drwxr-xr-x 2 codespace root      4096 Oct 28 19:01 .minikube
+drwxrwxr-x 4 codespace codespace 4096 Oct 28 18:50 .npm
+drwxr-xr-x 1 codespace codespace 4096 Oct 28 19:00 .oh-my-zsh
+drwxrwxr-x 2 codespace codespace 4096 Oct 28 19:05 .php
+-rw-r--r-- 1 codespace codespace  807 Mar 31  2024 .profile
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .python
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .ruby
+drwxr-xr-x 5 codespace codespace 4096 Nov 30 04:14 .vscode-remote
+-rw-r--r-- 1 codespace codespace   22 Oct 28 18:48 .zprofile
+-rw-r--r-- 1 codespace codespace 4196 Oct 28 18:48 .zshrc
+drwxr-xr-x 2 codespace codespace 4096 Dec  1 09:34 DeveloperPortfolio_Backups
+lrwxrwxrwx 1 root      root        33 Oct 28 19:05 java -> /usr/local/sdkman/candidates/java
+lrwxrwxrwx 1 root      root        20 Oct 28 19:05 nvm -> /usr/local/share/nvm
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+codespa+       1  0.0  0.0   1136   568 ?        Ss   08:58   0:00 /sbin/docker-init -- /bin/sh -c echo Container started trap "exit 0" 15 /usr/local/share/ssh-init.sh /usr/local/share/docker-init.sh exec "$@" while sleep 1 & wait $!; do :; done -
+codespa+       8  0.0  0.0   2804  1768 ?        S    08:58   0:00 /bin/sh -c echo Container started trap "exit 0" 15 /usr/local/share/ssh-init.sh /usr/local/share/docker-init.sh exec "$@" while sleep 1 & wait $!; do :; done -
+root          35  0.0  0.0  12024  3152 ?        Ss   08:58   0:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups
+root          76  0.0  0.6 1828604 52788 ?       Sl   08:58   0:02 /usr/bin/containerd --config /etc/containerd/config.toml
+root          77  0.0  1.1 2025420 97268 ?       Sl   08:58   0:01 dockerd --containerd /run/containerd/containerd.sock --dns 168.63.129.16
+codespa+     203  0.0  0.0   2804  1908 ?        Ss   08:58   0:00 /bin/sh
+root         220  0.0  0.0   2804  1804 ?        Ss   08:58   0:00 /bin/sh
+codespa+     660  0.0  0.0   2808  1952 ?        Ss   08:58   0:00 sh /home/codespace/.vscode-remote/bin/661626d0e72f97806550790a98fb87116c9db825/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825 --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+codespa+     669  0.3  1.6 1766076 130948 ?      Sl   08:58   0:10 /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/node /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/out/server-main.js --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825 --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+
+===== df -h =====
 Filesystem      Size  Used Avail Use% Mounted on
 overlay          32G   12G   19G  38% /
 tmpfs            64M     0   64M   0% /dev
 shm              64M     0   64M   0% /dev/shm
 /dev/root        29G   16G   14G  55% /vscode
+/dev/sda1        44G  2.2G   40G   6% /tmp
 /dev/loop4       32G   12G   19G  38% /workspaces
-/dev/sda1        44G  3.7G   39G   9% /tmp
-========== MEMORY ==========
+
+===== free -h =====
                total        used        free      shared  buff/cache   available
-Mem:           7.8Gi       2.0Gi       332Mi        66Mi       5.8Gi       5.7Gi
+Mem:           7.8Gi       2.5Gi       513Mi        65Mi       5.1Gi       5.3Gi
 Swap:             0B          0B          0B
-========== CPU INFORMATION ==========
-Architecture:                            x86_64
-CPU op-mode(s):                          32-bit, 64-bit
-Address sizes:                           48 bits physical, 48 bits virtual
-Byte Order:                              Little Endian
-CPU(s):                                  2
-On-line CPU(s) list:                     0,1
-Vendor ID:                               AuthenticAMD
-Model name:                              AMD EPYC 7763 64-Core Processor
-CPU family:                              25
-Model:                                   1
-Thread(s) per core:                      2
-Core(s) per socket:                      1
-Socket(s):                               1
-Stepping:                                1
-BogoMIPS:                                4890.84
-Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl tsc_reliable nonstop_tsc cpuid extd_apicid aperfmperf tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves user_shstk clzero xsaveerptr rdpru arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm
-Virtualization:                          AMD-V
-Hypervisor vendor:                       Microsoft
-Virtualization type:                     full
-L1d cache:                               32 KiB (1 instance)
-L1i cache:                               32 KiB (1 instance)
-L2 cache:                                512 KiB (1 instance)
-L3 cache:                                32 MiB (1 instance)
-NUMA node(s):                            1
-NUMA node0 CPU(s):                       0,1
-Vulnerability Gather data sampling:      Not affected
-Vulnerability Indirect target selection: Not affected
-Vulnerability Itlb multihit:             Not affected
-Vulnerability L1tf:                      Not affected
-Vulnerability Mds:                       Not affected
-Vulnerability Meltdown:                  Not affected
-Vulnerability Mmio stale data:           Not affected
-Vulnerability Reg file data sampling:    Not affected
-Vulnerability Retbleed:                  Not affected
-Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
-Vulnerability Spec store bypass:         Vulnerable
-Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
-Vulnerability Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
-Vulnerability Srbds:                     Not affected
-Vulnerability Tsa:                       Vulnerable: Clear CPU buffers attempted, no microcode
-Vulnerability Tsx async abort:           Not affected
-Vulnerability Vmscape:                   Not affected
