@@ -1,41 +1,25 @@
-================================
-       LINUX SYSTEM REPORT
-================================
+========================================
+       LINUX SYSTEM INFORMATION
+========================================
+Name: Aayush Singh Rawat
+Roll Number: 2601730393
+Date: Tue Dec  1 09:37:47 UTC 2026
 
-Date and Time:
-Mon Nov 30 04:36:26 UTC 2026
-
-Current User:
-codespace
-
-Hostname:
-codespaces-6f9c69
-
-Operating System:
-PRETTY_NAME="Ubuntu 24.04.5 LTS"
-
-Kernel Information:
-6.8.0-1070-azure
-
-System Uptime:
- 04:36:26 up  1:12,  0 user,  load average: 0.37, 0.23, 0.38
-
-Disk Usage:
-Filesystem      Size  Used Avail Use% Mounted on
-overlay          32G   12G   19G  38% /
-
-Memory Information:
-               total        used        free      shared  buff/cache   available
-Mem:           7.8Gi       2.0Gi       318Mi        66Mi       5.8Gi       5.7Gi
-Swap:             0B          0B          0B
-
-CPU Information:
-Architecture:                            x86_64
+CPU INFORMATION:
 CPU(s):                                  2
-On-line CPU(s) list:                     0,1
-Model name:                              AMD EPYC 7763 64-Core Processor
-NUMA node0 CPU(s):                       0,1
+Model name:                              AMD EPYC 9V74 80-Core Processor
 
-================================
-       REPORT COMPLETED
-================================
+MEMORY INFORMATION:
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       2.5Gi       169Mi        65Mi       5.5Gi       5.3Gi
+Total Memory: 7.8Gi
+Used Memory: 2.5Gi
+
+TOP 3 CPU PROCESSES:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+codespa+    5975  1.8  4.5 18787628 367268 ?     Sl   09:08   0:32 /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/node --dns-result-order=ipv4first /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+codespa+     700  1.6  4.4 18789540 363704 ?     Sl   08:58   0:38 /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/node --dns-result-order=ipv4first /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+codespa+     669  0.3  2.2 1832892 186960 ?      Sl   08:58   0:09 /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/node /vscode/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/out/server-main.js --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825 --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+
+========================================
+Report generated successfully.

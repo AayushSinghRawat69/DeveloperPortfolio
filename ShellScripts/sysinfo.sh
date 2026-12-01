@@ -1,46 +1,30 @@
+
 #!/bin/bash
+# Author: Aayush Singh Rawat
 
-echo "================================"
-echo "       LINUX SYSTEM REPORT"
-echo "================================"
+echo "========================================"
+echo "       LINUX SYSTEM INFORMATION"
+echo "========================================"
 
-echo ""
-echo "Date and Time:"
-date
-
-echo ""
-echo "Current User:"
-whoami
+echo "Name: Aayush Singh Rawat"
+echo "Roll Number: 2601730393"
+echo "Date: $(date)"
 
 echo ""
-echo "Hostname:"
-hostname
+echo "CPU INFORMATION:"
+lscpu | grep -E 'Model name|^CPU\(s\):' | head -2
 
 echo ""
-echo "Operating System:"
-cat /etc/os-release | grep PRETTY_NAME
+echo "MEMORY INFORMATION:"
+free -h | awk 'NR==1 || NR==2 {print}'
+echo "Total Memory: $(free -h | awk '/Mem:/ {print $2}')"
+echo "Used Memory: $(free -h | awk '/Mem:/ {print $3}')"
 
 echo ""
-echo "Kernel Information:"
-uname -r
+echo "TOP 3 CPU PROCESSES:"
+ps aux --sort=-%cpu | head -4
 
 echo ""
-echo "System Uptime:"
-uptime
+echo "========================================"
+echo "Report generated successfully."
 
-echo ""
-echo "Disk Usage:"
-df -h /
-
-echo ""
-echo "Memory Information:"
-free -h
-
-echo ""
-echo "CPU Information:"
-lscpu | grep -E 'Model name|Architecture|CPU\(s\)'
-
-echo ""
-echo "================================"
-echo "       REPORT COMPLETED"
-echo "================================"

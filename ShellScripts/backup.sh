@@ -1,28 +1,33 @@
-
 #!/bin/bash
+# Author: Aayush Singh Rawat
 
-# Backup Script for Developer Portfolio
+if [ -z "$1" ]; then
+    echo "Usage: ./backup.sh <folder>"
+    exit 1
+fi
 
-set -e
+SOURCE="$1"
 
-PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-BACKUP_DIR="$PROJECT_DIR/backups"
+if [ ! -d "$SOURCE" ]; then
+    echo "Error: Folder does not exist."
+    exit 1
+fi
 
-# Create backup directory
+BACKUP_DIR="$HOME/DeveloperPortfolio_Backups"
 mkdir -p "$BACKUP_DIR"
 
-# Generate date and time
-DATE=$(date +"%Y-%m-%d_%H-%M-%S")
+TIMESTAMP=$(date +"%Y-%m-%d_%H-%M-%S")
+FILENAME="backup_${TIMESTAMP}.tar.gz"
 
-# Create backup archive
-BACKUP_FILE="$BACKUP_DIR/portfolio_backup_$DATE.tar.gz"
+tar -czf "$BACKUP_DIR/$FILENAME" -C "$(dirname "$SOURCE")" "$(basename "$SOURCE")"
 
-tar -czf "$BACKUP_FILE" \
-    --exclude=".git" \
-    --exclude="backups" \
-    --exclude="*.swp" \
-    -C "$PROJECT_DIR" .
-
-echo "Backup completed successfully!"
-echo "Backup saved at: $BACKUP_FILE"
-
+if [ $? -eq 0 ]; then
+    SIZE=$(du -h "$BACKUP_DIR/$FILENAME" | cut -f1)
+    echo "Backup completed successfully!"
+    echo "Backup saved: $FILENAME"
+    echo "Backup size: $SIZE"
+    echo "$(date): SUCCESS - $FILENAME ($SIZE)" >> "$BACKUP_DIR/backup.log"
+else
+    echo "Backup failed."
+    exit 1
+fi
