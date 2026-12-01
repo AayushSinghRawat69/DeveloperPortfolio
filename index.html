@@ -5,53 +5,196 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aayush Singh Rawat | Portfolio</title>
+
     <style>
+        * {
+            margin: 0;f
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background: #101827;
+            background: #f4f7fb;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #17365d;
             color: white;
             text-align: center;
-            padding: 60px 20px;
+            padding: 55px 20px;
         }
-        h1 { color: #38bdf8; }
-        section {
-            max-width: 650px;
+
+        header h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        nav {
+            background: #102943;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 14px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 900px;
             margin: 30px auto;
-            padding: 20px;
-            background: #1e293b;
-            border-radius: 12px;
+            padding: 0 20px;
         }
-        a { color: #38bdf8; }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            color: #17365d;
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #e4edf8;
+            padding: 9px 16px;
+            border-radius: 20px;
+        }
+
+        .project {
+            border-left: 4px solid #17365d;
+            padding: 15px;
+            background: #f7f9fc;
+        }
+
+        a {
+            color: #1769aa;
+        }
+
+        .project a {
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #102943;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: white;
+            margin: 0 10px;
+        }
     </style>
 </head>
+
 <body>
-    <h1>Aayush Singh Rawat</h1>
-    <p>B.Tech CSE AI & ML Student</p>
 
-    <section>
-        <h2>About Me</h2>
-        <p>I am a first-year Computer Science student interested in
-        programming, web development and technology.</p>
-    </section>
+    <header>
+        <h1>Aayush Singh Rawat</h1>
+        <p>B.Tech CSE (AI & ML) | K.R. Mangalam University</p>
+        <p>Expected Graduation: 2030</p>
+    </header>
 
-    <section>
-        <h2>My Skills</h2>
-        <p>Python | HTML | CSS | Bash | Git | GitHub</p>
-    </section>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <section>
-        <h2>My Projects</h2>
-        <p>Personal Portfolio</p>
-        <p>Leaf Link</p>
-        <p>Smart Navi</p>
-    </section>
+    <main>
 
-    <section>
-        <h2>Contact</h2>
-        <p>Email: aayush.singh.rawat262@gmail.com</p>
-        <a href="https://github.com/AayushSinghRawat69">
-            Visit My GitHub
-        </a>
-    </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am Aayush Singh Rawat, a first-year B.Tech
+                Computer Science and Engineering student specialising
+                in Artificial Intelligence and Machine Learning at
+                K.R. Mangalam University.
+            </p>
+            <p>
+                I am learning programming, web development, Linux,
+                and software development tools. I enjoy building
+                projects and improving my technical skills.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills">
+                <span>Python (Beginner)</span>
+                <span>Bash</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Linux</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project">
+                <h3>DeveloperPortfolio</h3>
+                <p>
+                    A technical portfolio documenting my learning
+                    journey through Linux commands, Bash scripting,
+                    automation, REST API integration using curl and jq,
+                    and web development.
+                </p>
+
+                <a href="https://github.com/AayushSinghRawat69/DeveloperPortfolio"
+                   target="_blank">
+                    View Project on GitHub
+                </a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>
+                GitHub:
+                <a href="https://github.com/AayushSinghRawat69"
+                   target="_blank">Visit my GitHub</a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/aayush-singh-rawat-a53b11430/"
+                   target="_blank">Visit my LinkedIn</a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Aayush Singh Rawat | Personal Portfolio</p>
+    </footer>
+
 </body>
 </html>
